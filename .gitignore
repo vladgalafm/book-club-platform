@@ -1,0 +1,15 @@
+# Environment (real values live in .env / .env.local; see .env.example)
+.env
+.env.local
+
+# Build output
+.next/
+build/
+dist/
+node_modules/
+
+# Logs
+*.log
+
+# Misc
+initial-plan.md
